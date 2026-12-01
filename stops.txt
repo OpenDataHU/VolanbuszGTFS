@@ -12511,7 +12511,6 @@ hkir_217185_1,"Debrecen, Útőrház utca",47.574016,21.700887,,hkir_217185,
 hkir_217185_2,"Debrecen, Útőrház utca",47.573758,21.700063,,hkir_217185,
 hkir_217186,"Debrecen, vasútállomás",47.521670,21.627040,1,,
 hkir_217186_21,"Debrecen, vasútállomás",47.520751,21.628373,,hkir_217186,21
-hkir_217186_22,"Debrecen, vasútállomás",47.521574,21.625473,,hkir_217186,22
 hkir_217186_23,"Debrecen, vasútállomás",47.521773,21.628610,,hkir_217186,23
 hkir_217187,"Debrecen, Vágóhíd utca",47.520367,21.656461,1,,
 hkir_217187_1,"Debrecen, Vágóhíd utca",47.520748,21.655085,,hkir_217187,

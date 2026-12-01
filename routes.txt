@@ -664,8 +664,7 @@ hkir_V-33367,hkir_V-33367-H-3-76Y,76Y,Mars tér - Szentmihály,3,,1A3236,FFFFFF,
 hkir_V-33367,hkir_V-33367-H-3-77,77,"Baktó, Völgyérhát utca - Mars tér - Szeged vasútállomás",3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-77A,77A,"Baktó, Völgyérhát utca - Mars tér",3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-78,78,Mars tér - Béketelep - Rókusi körút - Mars tér (körjárat),3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-78A,78A,78  Mars tér - Rókusi körút - Béketelep - Mars tér (körjáratt,3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-79,79,79 Mars tér - ELI lézeres kutatóközpont - Rheinmetall,3,,1A3236,FFFFFF,local
+hkir_V-33367,hkir_V-33367-H-3-79,79,79 Mars tér (üzletsor.) - Béketelep - ELI lézeres kutatóközpont - Rheinmetall,3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-79B,79B,79 Mars tér - ELI lézeres kutatóközpont - Rheinmetall,3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-7F,7F,"Mars tér - Kiskundorozsma, Sziksósfürdő",3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-84,84,"Újszeged, Gabonakutató - Makkosháza",3,,1A3236,FFFFFF,local
