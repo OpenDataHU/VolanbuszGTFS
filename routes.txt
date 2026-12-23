@@ -2612,7 +2612,7 @@ hkir_V,hkir_V-R-200-6305,6305,Zalaszentgrót - Mihályfa/Sümegcsehi - Sümeg,20
 hkir_V,hkir_V-R-200-6306,6306,Zalaszentgrót - Zalacsány - Hévíz - Keszthely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6306,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-6307,6307,Zalaszentgrót - Zalacsány - Szentgyörgyvár - Keszthely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6307,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-6308,6308,Kehidakustány-Zalacsány-Zalaapáti-Sármellék-Hévíz-Keszthely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6308,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-6309,6309,Zalaszentgrót - Zalaszentlászló - Zalacsány - Zalaapáti - Pacsa,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6309,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-6309,6309,Zalaszentgrót-Zalaszentlászló-Zalacsány-Zalaapáti-Pacsa ,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6309,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-631,631,Budapest - Alsónémedi - Bugyi,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2510,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-6310,6310,Zalaszentgrót - Zalaszentlászló - Zalacsány - Zalaapáti - Hévíz - Keszthely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6310,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-6315,6315,Zalaszentgrót - Zalaszentgrót(Zalakoppány),200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/6315,F6AC00,152B32,regional
@@ -2876,7 +2876,7 @@ hkir_V,hkir_V-R-200-7020,7020,Győr - Mezőörs - Kisbér - Bakonyszombathely,20
 hkir_V,hkir_V-R-200-7021,7021,Győr - Kisbér - Mór,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7021,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7022,7022,Győr - Mezőörs - Bakonyszombathely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7022,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7023,7023,Tápszentmiklós-Nyalka-Győr,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7023,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7024,7024,Győr - Táp - Bakonyszombathely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7024,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7024,7024,Győr-Győrság-Tápszentmiklós-Bakonyszombathely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7024,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7025,7025,Győr - Győrság - Tápszentmiklós,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7025,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7027,7027,Fenyőfő-Sikátor-Lázi-Bakonypéterd-Pannonhalma,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7027,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7028,7028,Fenyőfő-Sikátor-Táp-Győrság-Pannonhalma,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7028,F6AC00,152B32,regional
@@ -2884,7 +2884,7 @@ hkir_V,hkir_V-R-200-7029,7029,Sikátor - Veszprémvarsány - Lázi - Bakonyszent
 hkir_V,hkir_V-R-200-703,703,Martonvásár - Tordas - Gyúró,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/8170,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7030,7030,Győr - Pannonhalma - Ravazd - Győrasszonyfa,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7030,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7031,7031,Győr - Ravazd - Lázi - Veszprémvarsány - Sikátor,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7031,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7032,7032,Győr - Ravazd -  Románd - Bakonyszentlászló,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7032,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7032,7032,Győr - Ravazd - Lázi - Románd - Bakonyszentlászló,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7032,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7033,7033,Győr - Lázi - Románd - Bakonyszentlászló - Dudar/Zirc - Veszprém,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7033,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7034,7034,"Győr - Győrújbarát-hegy,gyermektábor",200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7034,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7035,7035,Győr - Győrújbarát - Nyúl,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7035,F6AC00,152B32,regional
@@ -2979,7 +2979,7 @@ hkir_V,hkir_V-R-200-719,719,Velence - Kápolnásnyék,200,https://www.mavcsoport
 hkir_V,hkir_V-R-200-7192,7192,Kapuvár - Fertőd - Fertőszentmiklós,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7192,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7193,7193,Kapuvár - Fertőd - Fertőszentmiklós - Petőháza - Cirák,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7193,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7195,7195,Kapuvár - Iván - Fertőszentmiklós - Fertőd - Kapuvár,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7195,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7196,7196,Kapuvár - Fertőszentmiklós/Petőháza,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7196,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7196,7196,Kapuvár - Fertőd - Fertőszentmiklós/Petőháza,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7196,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-720,720,Budapest - Diósd - Érd,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2720,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7205,7205,Sopron - Fertőrákos,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7205,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7207,7207,Győr - Csorna - Kapuvár - Petőháza - Sopron,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7207,F6AC00,152B32,regional
@@ -3178,7 +3178,7 @@ hkir_V,hkir_V-R-200-7736,7736,Tapolca - Uzsa - Sümeg,200,https://www.mavcsoport
 hkir_V,hkir_V-R-200-774,774,Budapest - M1 - Páty - Budajenő - Perbál - Zsámbék,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2820,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7742,7742,Tapolca - Nyirád - Devecser,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7742,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7744,7744,"Zánka - Révfülöp,vá. - Kővágóörs - Balatonhenye",200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7744,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7746,7746,Badacsonytördemic - Ábrahámhegy - Salföld,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7746,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7746,7746,Nemesgulács-Badacsonytördemic-Ábrahámhegy-Salföld,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7746,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-775,775,Budapest - M1 - Zsámbék - Gyermely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2836,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7751,7751,Sümeg - Hosztót - Jánosháza,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7751,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7752,7752,"Sümeg - Hosztót - Karakószörcsök,v.mh - Kerta - Kamond",200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7752,F6AC00,152B32,regional
@@ -3203,11 +3203,11 @@ hkir_V,hkir_V-R-200-7805,7805,Ajka - Székpuszta - Devecser,200,https://www.mavc
 hkir_V,hkir_V-R-200-7806,7806,Ajka - Devecser - Doba,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7806,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7807,7807,Ajka - Devecser - Adorjánháza - Külsővat,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7807,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7808,7808,Ajka - Devecser - Dabrony,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7808,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7809,7809,Ajka - Oroszi,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7809,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7809,7809,Ajka-Oroszi-Doba,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7809,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-781,781,Budapest - Páty - Zsámbék - Gyermely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2835,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7810,7810,Ajka - Tüskevár - Somlószőlős,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7810,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7811,7811,Ajka - Székpuszta - Devecser - Sümeg,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7811,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7812,7812,Ajka - Kolontár - Devecser - Karakószörcsök,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7812,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7812,7812,Ajka - Kolontár - Devecser - Karakószörcsök - Kamond,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7812,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7813,7813,Ajka - Székpuszta - Devecser - Veszprémgalsa,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7813,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7814,7814,Ajka - Székpuszta - Somlószőlősi elág. - Dabrony,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7814,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7816,7816,Ajka - Székpuszta - Devecser - Pusztamiske - Nyirád,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7816,F6AC00,152B32,regional
@@ -3226,7 +3226,7 @@ hkir_V,hkir_V-R-200-7843,7843,Ajka - Devecser - Kisberzseny - Karakószörcsök,
 hkir_V,hkir_V-R-200-7844,7844,Ajka - Devecser - Kisberzseny,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7844,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7846,7846,Ajka - Somlójenő - Kisberzseny - Kamond,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7846,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7847,7847,Ajka - Kolontár - Devecser - Pusztamiske - Nyirád,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7847,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7848,7848,Ajka - Jánosháza - Celldömölk,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7848,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7848,7848,Ajka-Devecser-Jánosháza-Celldömölk,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7848,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7849,7849,Devecser-Apácatorna-Kisberzseny-Kamond,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7849,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-785,785,Budapest - Páty - Zsámbék - Gyermely,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2835,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7852,7852,Ajka - Kolontár - Somlószőlősi elág. - Dabrony,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7852,F6AC00,152B32,regional
@@ -3239,7 +3239,7 @@ hkir_V,hkir_V-R-200-7888,7888,Külsővat - Adorjánháza - Boba - Kamond,200,htt
 hkir_V,hkir_V-R-200-789,789,Budapest - Páty - Budajenő - Perbál - Zsámbék,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/2838,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7901,7901,Pápa - Vaszar - Gecse - Szerecseny,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7901,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7902,7902,Pápa - Takácsi - Szerecseny,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7902,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7904,7904,Pápa - Takácsi - Vaszar - Gecse,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7904,F6AC00,152B32,regional
+hkir_V,hkir_V-R-200-7904,7904,Pápa-Takácsi-Vaszar-Gecse-Szerecseny,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7904,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7908,7908,Pápa - Vaszar - Gecse,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7908,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7912,7912,Pápa - Vanyola - Lovászpatona - Nagydém - Gic,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7912,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7914,7914,Pápa - Vanyola - Lovászpatona - Tét - Győr,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7914,F6AC00,152B32,regional
