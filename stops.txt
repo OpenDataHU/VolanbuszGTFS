@@ -57099,6 +57099,8 @@ hkir_777550_2,"Dömsöd, Kossuth Lajos utca 136.",47.086342,19.005054,,hkir_7775
 hkir_777551,"Dömsöd, Kossuth Lajos utca 9.",47.097150,19.008690,1,,
 hkir_777551_1,"Dömsöd, Kossuth Lajos utca 9.",47.096977,19.008583,,hkir_777551,
 hkir_777551_2,"Dömsöd, Kossuth Lajos utca 9.",47.097320,19.008789,,hkir_777551,
+hkir_777552,"Dömsöd, Neptun part",47.077200,18.978560,1,,
+hkir_777552_1,"Dömsöd, Neptun part",47.077198,18.978564,,hkir_777552,
 hkir_777553,"Dömsöd, Nyár utca",47.091910,19.022580,1,,
 hkir_777553_1,"Dömsöd, Nyár utca",47.091914,19.022659,,hkir_777553,
 hkir_777553_2,"Dömsöd, Nyár utca",47.091826,19.022744,,hkir_777553,
