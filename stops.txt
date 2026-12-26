@@ -28089,7 +28089,6 @@ hkir_334460,Makkosházi körút,46.272331,20.150148,1,,
 hkir_334460_1,Makkosházi körút,46.272316,20.150142,,hkir_334460,
 hkir_334461,Makkosházi körút (Csongrádi sugárút),46.271516,20.148981,1,,
 hkir_334461_1,Makkosházi körút (Csongrádi sugárút),46.273066,20.147845,,hkir_334461,
-hkir_334461_2,Makkosházi körút (Csongrádi sugárút),46.271516,20.148981,,hkir_334461,
 hkir_334462,Makkosházi körút (Rókusi körút),46.272385,20.147089,1,,
 hkir_334462_1,Makkosházi körút (Rókusi körút),46.272385,20.147089,,hkir_334462,
 hkir_334464,Malom (Dorozsmai út),46.273570,20.071120,1,,
@@ -34285,7 +34284,6 @@ hkir_441872_6,"Siófok, autóbusz-állomás",46.908009,18.055929,,hkir_441872,6
 hkir_441872_7,"Siófok, autóbusz-állomás",46.907828,18.056089,,hkir_441872,7
 hkir_441872_8,"Siófok, autóbusz-állomás",46.907666,18.055926,,hkir_441872,8
 hkir_441872_9,"Siófok, autóbusz-állomás",46.907601,18.055801,,hkir_441872,9
-hkir_441872_99,"Siófok, autóbusz-állomás",46.907502,18.055201,,hkir_441872,
 hkir_441873,"Siófok, Badacsony utca",46.901058,18.022575,1,,
 hkir_441873_1,"Siófok, Badacsony utca",46.901113,18.022964,,hkir_441873,
 hkir_441873_2,"Siófok, Badacsony utca",46.901003,18.022186,,hkir_441873,
@@ -35787,7 +35785,6 @@ hkir_445247_1,"Gyönk, autóbusz-állomás",46.557630,18.477814,,hkir_445247,1
 hkir_445247_2,"Gyönk, autóbusz-állomás",46.557630,18.477814,,hkir_445247,2
 hkir_445247_3,"Gyönk, autóbusz-állomás",46.557630,18.477814,,hkir_445247,3
 hkir_445247_4,"Gyönk, autóbusz-állomás",46.557630,18.477814,,hkir_445247,4
-hkir_445247_99,"Gyönk, autóbusz-állomás",46.557630,18.477814,,hkir_445247,
 hkir_445248,"Gyönk, József Attila utca",46.550888,18.480420,1,,
 hkir_445248_1,"Gyönk, József Attila utca",46.550688,18.480503,,hkir_445248,
 hkir_445248_2,"Gyönk, József Attila utca",46.551088,18.480337,,hkir_445248,
@@ -36703,7 +36700,6 @@ hkir_445612_25,"Szekszárd, autóbusz-állomás",46.349223,18.711884,,hkir_44561
 hkir_445612_26,"Szekszárd, autóbusz-állomás",46.349083,18.711889,,hkir_445612,26
 hkir_445612_27,"Szekszárd, autóbusz-állomás",46.348951,18.711905,,hkir_445612,27
 hkir_445612_28,"Szekszárd, autóbusz-állomás",46.348809,18.711951,,hkir_445612,28
-hkir_445612_99,"Szekszárd, autóbusz-állomás",46.348721,18.711956,,hkir_445612,
 hkir_445613,"Szekszárd, autóbusz-állomás (helyi)",46.348468,18.712011,1,,
 hkir_445613_29,"Szekszárd, autóbusz-állomás (helyi)",46.348348,18.712010,,hkir_445613,29
 hkir_445613_30,"Szekszárd, autóbusz-állomás (helyi)",46.348176,18.712002,,hkir_445613,30
@@ -40123,7 +40119,6 @@ hkir_550151_6,"Sopron, autóbusz-állomás",47.688592,16.586216,,hkir_550151,6
 hkir_550151_7,"Sopron, autóbusz-állomás",47.688632,16.586141,,hkir_550151,7
 hkir_550151_8,"Sopron, autóbusz-állomás",47.688446,16.585997,,hkir_550151,8
 hkir_550151_9,"Sopron, autóbusz-állomás",47.688370,16.586150,,hkir_550151,9
-hkir_550151_99,"Sopron, autóbusz-állomás",47.688489,16.586631,,hkir_550151,
 hkir_550152,"Sopron, Bajcsy-Zsilinszky utca, egyetem",47.680149,16.578074,1,,
 hkir_550152_1,"Sopron, Bajcsy-Zsilinszky utca, egyetem",47.680447,16.578245,,hkir_550152,
 hkir_550152_2,"Sopron, Bajcsy-Zsilinszky utca, egyetem",47.679848,16.577908,,hkir_550152,
@@ -57348,7 +57343,6 @@ hkir_777656_18,"Érd, autóbusz-állomás",47.379733,18.926279,,hkir_777656,18
 hkir_777656_19,"Érd, autóbusz-állomás",47.379733,18.926279,,hkir_777656,19
 hkir_777656_20,"Érd, autóbusz-állomás",47.379733,18.926279,,hkir_777656,20
 hkir_777656_21,"Érd, autóbusz-állomás",47.379733,18.926279,,hkir_777656,21
-hkir_777656_99,"Érd, autóbusz-állomás",47.379730,18.925320,,hkir_777656,
 hkir_777660,"Érd, Bagoly utca",47.379030,18.893300,1,,
 hkir_777660_1,"Érd, Bagoly utca",47.379080,18.893315,,hkir_777660,
 hkir_777660_2,"Érd, Bagoly utca",47.378981,18.893278,,hkir_777660,
@@ -58678,6 +58672,8 @@ hkir_778253_1,"Mogyoród, Fő tér",47.600308,19.239150,,hkir_778253,
 hkir_778253_2,"Mogyoród, Fő tér",47.600369,19.239055,,hkir_778253,
 hkir_778255,"Mogyoród, HÉV-állomás",47.595550,19.271460,1,,
 hkir_778255_1,"Mogyoród, HÉV-állomás",47.595557,19.271513,,hkir_778255,
+hkir_778256,"Mogyoród, HUNGARORING főbejárat",47.583744,19.241831,1,,
+hkir_778256_1,"Mogyoród, HUNGARORING főbejárat",47.583744,19.241831,,hkir_778256,
 hkir_778258,"Mogyoród, Kerektó Ipari park",47.590162,19.241067,1,,
 hkir_778258_1,"Mogyoród, Kerektó Ipari park",47.589783,19.241127,,hkir_778258,
 hkir_778258_2,"Mogyoród, Kerektó Ipari park",47.590205,19.241027,,hkir_778258,
