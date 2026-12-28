@@ -1,2 +1,2 @@
 feed_id,feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_includes_prefixed_ids
-hkir,Delta Systems Kft.,https://deltatechnologies.hu/,hu,20261227,20270327,01796.20261227,true
+hkir,Delta Systems Kft.,https://deltatechnologies.hu/,hu,20261228,20270328,01797.20261228,true
