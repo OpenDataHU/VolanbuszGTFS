@@ -115,7 +115,6 @@ hkir_V-12575,hkir_V-12575-H-3-2,2,Autóbusz-állomás - Gyár utca,3,,1A3236,FFF
 hkir_V-12575,hkir_V-12575-H-3-3,3,Autóbusz-állomás - Lentihegy,3,,1A3236,FFFFFF,local
 hkir_V-12575,hkir_V-12575-H-3-94,94,Autóbusz-állomás - Bárszentmihályfa  Lentikápolna - Autóbusz-állomás,3,,1A3236,FFFFFF,local
 hkir_V-13532,hkir_V-13532-H-3-1,1,Autóbusz-állomás - Horvátnádalja - Autóbusz-állomás,3,,1A3236,FFFFFF,local
-hkir_V-13532,hkir_V-13532-H-3-1A,1A,Autóbusz-állomás - Horvátnádalja - Autóbusz-állomás,3,,1A3236,FFFFFF,local
 hkir_V-13532,hkir_V-13532-H-3-2,2,Autóbusz-állomás - Bartók lakótelep - Szabadság tér - Autóbusz-állomás,3,,1A3236,FFFFFF,local
 hkir_V-13657,hkir_V-13657-H-3-1,1,Kenessey Kórház - Bajcsy út - Vasútállomás,3,,1A3236,FFFFFF,local
 hkir_V-13657,hkir_V-13657-H-3-1A,1A,1A Vasútállomás- Madách L.-Kenessey Kórház,3,,1A3236,FFFFFF,local
@@ -297,7 +296,6 @@ hkir_V-17631,hkir_V-17631-H-3-5,5,"Autóbusz-állomás - Szépvölgyi u. - Kilit
 hkir_V-17631,hkir_V-17631-H-3-7,7,"Autóbusz-állomás - Boróka u. - Somogyfok - Töreki, Alsó",3,,1A3236,FFFFFF,local
 hkir_V-17941,hkir_V-17941-H-3-1,1,"Autóbusz-állomás - Henész, forduló",3,,1A3236,FFFFFF,local
 hkir_V-17941,hkir_V-17941-H-3-5,5,Autóbusz-állomás - Éltes Mátyás Iskola,3,,1A3236,FFFFFF,local
-hkir_V-18209,hkir_V-18209-H-3-1,1,Hatvani út - Autóbusz-állomás - Platán u. - Szent István krt - Kórház - Vasútállomás - Electrolux,3,,1A3236,FFFFFF,local
 hkir_V-18421,hkir_V-18421-H-3-1,1,"Autóbusz-állomás - Kórház - Gyenesdiás, sportpálya",3,,1A3236,FFFFFF,local
 hkir_V-18421,hkir_V-18421-H-3-2,2,Autóbusz-állomás - Vaszary utca - Fodor utca - Autóbusz-állomás,3,,1A3236,FFFFFF,local
 hkir_V-18421,hkir_V-18421-H-3-3,3,"Autóbusz-állomás - Egyetem, kollégium - Szendrey telep",3,,1A3236,FFFFFF,local
@@ -682,12 +680,7 @@ hkir_V-33367,hkir_V-33367-H-3-91E,91E,"Széchenyi tér - Szőreg, Malom - Mars t
 hkir_V-33367,hkir_V-33367-H-3-926,926,926 Új-Petőfitelep - Szilléri sgt. - Széchenyi tér - Szentmihály,3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-92E,92E,"Széchenyi tér - Tarján, Víztorony tér - Petőfitelep, Fő tér - Új-Petőfitelep - Tarján, Víztorony",3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-93E,93E,"Széchenyi tér - Makkosházi krt. - Rókusi krt. - Kiskundorozsma, Czékus utca",3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-960,960,960 Mars tér - Szőreg,3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-971,971,971 Mars tér - Erdélyi tér - Mars tér,3,,1A3236,FFFFFF,local
 hkir_V-33367,hkir_V-33367-H-3-974,974,974 Tápé- Dugonics tér (Tisza L. krt)-Gyálarét,3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-975,975,975 Széchenyi tér - Kiskundorozsma,3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-977,977,977 Baktó - Mars tér - Vasútállomás,3,,1A3236,FFFFFF,local
-hkir_V-33367,hkir_V-33367-H-3-978,978,978 Mars tér - Béketelep - Kiskundorozsma,3,,1A3236,FFFFFF,local
 hkir_V-33534,hkir_V-33534-H-3-1,1,"Nagybátony, va. - Szorospatak",3,,1A3236,FFFFFF,local
 hkir_V-33534,hkir_V-33534-H-3-2,2,"Nagybátony, vá - Maconka",3,,1A3236,FFFFFF,local
 hkir_V-33534,hkir_V-33534-H-3-3,3,"Szorospatak - Kisterenye, bányatelep",3,,1A3236,FFFFFF,local
@@ -2866,8 +2859,6 @@ hkir_V,hkir_V-R-200-7010,7010,Győr - Rétalap - Bábolna,200,https://www.mavcso
 hkir_V,hkir_V-R-200-7012,7012,Győr - Bőny - Rétalap - Mezőörs,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7012,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7013,7013,Tényő-Győr,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7013,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7014,7014,Győr - Győrújbarát-hegy - Pápateszér,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7014,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7015,7015,Győr - Győrújbarát - Győrasszonyfa,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7015,F6AC00,152B32,regional
-hkir_V,hkir_V-R-200-7016,7016,Győr - Koroncó - Kajárpéc,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7016,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7017,7017,Nyúl - Pannonhalma - Győrság - Mezőörs,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7017,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7018,7018,Pannonhalma - Győrság - Táp - Veszprémvarsány,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7018,F6AC00,152B32,regional
 hkir_V,hkir_V-R-200-7019,7019,Győr - Győrszemere,200,https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vonali-menetrendek/7019,F6AC00,152B32,regional
